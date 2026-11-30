@@ -2,7 +2,7 @@
 
 **Will this discount actually make money?** Enter a product's price and costs, compare up to three offers (% off, $ off or a free gift), and see the sales lift each one needs just to break even.
 
-**[Live demo →](https://adela-lam-margin-calculator.vercel.app)** · Built by [Adela Lam](https://adelawlam.wordpress.com), brand & marketing leader
+**[Live demo →](https://adela-lam-margin-calculator.vercel.app)** · Built by [Adela Lam](https://www.adelalam.com), brand & marketing leader
 
 ![Three offers compared side by side, with a chart of profit against sales lift](docs/screenshot.png)
 
@@ -12,7 +12,7 @@
 
 Promo planning usually starts with "what discount should we run?" The better first question is **"how much more do we need to sell for this discount to pay for itself?"** The answer is often uncomfortable. On a product with a 53% contribution margin, 20% off needs about **65% more sales** just to match the profit of doing nothing.
 
-This calculator puts that maths in front of everyone before the offer is locked. It's the thinking behind the "fewer, bigger sale moments" approach in my [Growth Strategy case study](https://adelawlam.wordpress.com/promotionstrategy/), where cutting maximum discount depth protected margin without losing revenue.
+This calculator puts that maths in front of everyone before the offer is locked. It's the thinking behind the "fewer, bigger sale moments" approach in my [Growth Strategy case study](https://www.adelalam.com/promotionstrategy), where cutting maximum discount depth protected margin without losing revenue.
 
 ## What it does
 
